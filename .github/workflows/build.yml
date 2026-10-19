@@ -167,7 +167,8 @@ jobs:
         Pin-Priority: 400
 
 
-        Package: libfreetype* libbz2*  libfontconfig* uuid-dev libuuid1 tk-dev tk8.6-dev libx11*
+        #Package: libfreetype* libbz2* libfontconfig* tk-dev tk8.6-dev libx11*
+        Package: libfreetype* libbz2* libfontconfig* libx11*
         Pin: release n=resolute
         Pin-Priority: 850
 
@@ -428,10 +429,6 @@ jobs:
         Pin: release a=experimental
         Pin-Priority: 400
 
-
-        #Package: libfreetype* libbz2*  libfontconfig* uuid-dev libuuid1  util-linux libmount* libblkid*
-        #Pin: release n=resolute
-        #Pin-Priority: 850
 
         Package: libfreetype* libbz2* libfontconfig* libx11*
         Pin: release n=resolute
