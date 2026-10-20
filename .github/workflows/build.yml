@@ -167,7 +167,6 @@ jobs:
         Pin-Priority: 400
 
 
-        #Package: libfreetype* libbz2* libfontconfig* tk-dev tk8.6-dev libx11*
         Package: libfreetype* libbz2* libfontconfig* libx11*
         Pin: release n=resolute
         Pin-Priority: 850
