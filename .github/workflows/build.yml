@@ -551,7 +551,7 @@ jobs:
         echo "M_PLUS_REV=$M_PLUS_REV" >> $GITHUB_OUTPUT
         echo "<sub>\$M_PLUS_REV = ${M_PLUS_REV}</sub>" >> $GITHUB_STEP_SUMMARY
 
-        # git merge --no-edit origin/pull/32073/merge
+        git merge --no-edit origin/pull/32073/merge
         git log --all --graph --date-order --decorate --oneline -16
         echo ----------------------------------------------------------
 
