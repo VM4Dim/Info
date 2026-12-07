@@ -70,8 +70,8 @@ jobs:
       CMAKE_C_COMPILER_LAUNCHER:   ccache
       CMAKE_CXX_COMPILER_LAUNCHER: ccache
 
-      LAST_UBUNTU_DIST: stonking
-#      LAST_UBUNTU_DIST: tenacious
+#      LAST_UBUNTU_DIST: stonking
+      LAST_UBUNTU_DIST: tenacious
 
     outputs:
       OCCT_MASTER_REV: ${{steps.check-rev.outputs.OCCT_MASTER_REV}}
