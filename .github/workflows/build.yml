@@ -595,6 +595,10 @@ jobs:
            -e 's|{_IMPORT_PREFIX}/shiboken6/include|{_IMPORT_PREFIX}/../include/shiboken6|' \
            -i /usr/lib/x86_64-linux-gnu/cmake/Shiboken6/Shiboken6Targets.cmake
 
+        sudo sed \
+           -e 's|#define MED_HAVE_MPI|// #define MED_HAVE_MPI|' \
+           -i /usr/include/med.h
+
         git status
         git diff
 
