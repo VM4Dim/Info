@@ -144,9 +144,13 @@ jobs:
     - name: Apt Set
       if: ${{steps.check-rev.outputs.OCCT_NEED_BUILD == 'YES'}}
       run: |
-        echo "deb http://archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}} main restricted universe multiverse" | sudo tee /etc/apt/sources.list.d/plus.list
-        # echo "deb http://ftp.debian.org/debian sid main contrib non-free"                                      | sudo tee -a /etc/apt/sources.list.d/plus.list
-        # echo "deb http://ftp.debian.org/debian experimental main contrib non-free"                             | sudo tee -a /etc/apt/sources.list.d/plus.list
+        echo "deb http://archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}           main restricted universe multiverse" \
+          | sudo tee    /etc/apt/sources.list.d/plus.list
+        echo "deb http://archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}-proposed  main restricted universe multiverse" \
+          | sudo tee -a /etc/apt/sources.list.d/plus.list
+
+        # echo "deb http://ftp.debian.org/debian sid          main contrib non-free"  | sudo tee -a /etc/apt/sources.list.d/plus.list
+        # echo "deb http://ftp.debian.org/debian experimental main contrib non-free"  | sudo tee -a /etc/apt/sources.list.d/plus.list
 
         cat <<EOF | sudo tee /etc/apt/preferences.d/plus-pin
 
