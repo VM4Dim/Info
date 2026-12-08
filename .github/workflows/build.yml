@@ -173,9 +173,9 @@ jobs:
         Pin-Priority: 400
 
 
-        Package: libfreetype* libbz2* libfontconfig* libx11*
-        Pin: release n=resolute
-        Pin-Priority: 850
+        # Package: libfreetype* libbz2* libfontconfig* libx11*
+        # Pin: release n=resolute
+        # Pin-Priority: 850
 
 
         EOF
@@ -211,7 +211,7 @@ jobs:
           ccache                           \
           gcc-16  g++-16  gfortran-16      \
           binutils                         \
-          libfreetype-dev   libfreetype6   \
+          libfreetype-dev                  \
           libfreeimage-dev                 \
           tcl-dev tk-dev    tcl tk         \
           libgl-dev         libgl1         \
@@ -436,9 +436,9 @@ jobs:
         Pin-Priority: 400
 
 
-        Package: libfreetype* libbz2* libfontconfig* libx11*
-        Pin: release n=resolute
-        Pin-Priority: 850
+        # Package: libfreetype* libbz2* libfontconfig* libx11*
+        # Pin: release n=resolute
+        # Pin-Priority: 850
 
 
         EOF
