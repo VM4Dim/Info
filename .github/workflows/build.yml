@@ -177,8 +177,9 @@ jobs:
 
 
         # Package: libfreetype* libbz2* libfontconfig* libx11*
-        # Pin: release n=resolute
-        # Pin-Priority: 850
+        Package: libbz2*
+        Pin: release n=resolute
+        Pin-Priority: 850
 
 
         EOF
