@@ -102,6 +102,7 @@ jobs:
         cd $SOURCE_DIR
         # git reset --hard 5ce5f2e4d
         # git reset --hard 519036936
+        git reset --hard 4720ded4a   # 7228
         git log --all --graph --date-order --decorate --oneline -12
 
     - name: Check revision
