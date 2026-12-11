@@ -103,6 +103,8 @@ jobs:
         # git reset --hard 5ce5f2e4d
         # git reset --hard 519036936
         git reset --hard 4720ded4a   # 7228
+        # git reset --hard 9ef12cfb3   # 7229
+        # git reset --hard b0128e6e6   # 7231
         git log --all --graph --date-order --decorate --oneline -12
 
     - name: Check revision
@@ -409,11 +411,11 @@ jobs:
       run: |
         echo 'APT::Default-Release ${{env.LAST_UBUNTU_DIST}};' | sudo tee /etc/apt/apt.conf.d/Default-Release
 
-        # echo "deb http://archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}           main restricted universe multiverse"  | sudo tee    /etc/apt/sources.list.d/plus.list
-        # echo "deb http://archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}-proposed  main restricted universe multiverse"  | sudo tee -a /etc/apt/sources.list.d/plus.list
+        echo "deb http://archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}           main restricted universe multiverse"  | sudo tee    /etc/apt/sources.list.d/plus.list
+        echo "deb http://archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}-proposed  main restricted universe multiverse"  | sudo tee -a /etc/apt/sources.list.d/plus.list
 
-        echo "deb http://azure.archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}           main restricted universe multiverse"  | sudo tee    /etc/apt/sources.list.d/plus.list
-        echo "deb http://azure.archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}-proposed  main restricted universe multiverse"  | sudo tee -a /etc/apt/sources.list.d/plus.list
+        # echo "deb http://azure.archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}           main restricted universe multiverse"  | sudo tee    /etc/apt/sources.list.d/plus.list
+        # echo "deb http://azure.archive.ubuntu.com/ubuntu ${{env.LAST_UBUNTU_DIST}}-proposed  main restricted universe multiverse"  | sudo tee -a /etc/apt/sources.list.d/plus.list
 
         # echo "deb http://ftp.debian.org/debian sid           main contrib non-free"                         | sudo tee -a /etc/apt/sources.list.d/plus.list
         # echo "deb http://ftp.debian.org/debian experimental  main contrib non-free"                         | sudo tee -a /etc/apt/sources.list.d/plus.list
