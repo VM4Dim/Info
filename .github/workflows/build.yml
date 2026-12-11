@@ -100,9 +100,7 @@ jobs:
     - name: Git Reset
       run: |
         cd $SOURCE_DIR
-        # git reset --hard 5ce5f2e4d
-        # git reset --hard 519036936
-        git reset --hard 4720ded4a   # 7228
+        # git reset --hard 4720ded4a   # 7228
         # git reset --hard 9ef12cfb3   # 7229
         # git reset --hard b0128e6e6   # 7230
         git log --all --graph --date-order --decorate --oneline -12
@@ -486,6 +484,7 @@ jobs:
           libboost-thread-dev           \
           libmedc-dev                   \
           libfreeimage-dev              \
+          libfreeimage3                 \
           libfreetype-dev               \
           libharfbuzz-dev               \
           libgtest-dev  libgmock-dev    \
